@@ -7,7 +7,9 @@ Human Capital Management (HCM) refers to a method of employee staffing wherein t
 * Development of skills and knowledge improvement form a crucial part of HCM. It helps in increasing the knowledge base of the employees for better productivity. When the employees are up to date with the latest developments in specific field, they become self sufficient.
 * It also contributes towards soft skill and personality development of the workforce. Sound communication skills help to solve problems within teams as well as conveying the right information to the management.
 * Lastly, it helps in figuring out the lacking pointers within employees for a better solution.
+
 With all these advantages, the following are the factors that drive HCM.
+
 * Proper leadership practices are one of the prime factors towards HCM enhancement. Keeping the communication channels open and clear along with proper treatment of employees goes a long way in building up brand loyalty. A common platform for suggestions and feedback between management and employees develops inclusiveness within workforce.
 * Driving employee engagement by recognizing and rewarding the outstanding efforts of employees, reducing overburden work pressure by setting time appropriate goals and evaluation from time to time helps in building up the strong employee and management relationship.
 * The availability of information related to specific area of functioning is crucial to improve the productivity of the resources. Training programs and sessions can be very helpful in this regard. Information sharing and team work contribute significantly towards HCM.
